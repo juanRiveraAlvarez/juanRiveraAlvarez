@@ -24,7 +24,7 @@ I design, ship and keep alive backend systems: REST APIs, microservices, event-d
 
 Last tour: backend at **NEU Energy**, building the platform behind EV charging infrastructure — 30 active stations, ~50 sessions a day, OCPP 1.6 over persistent bidirectional sockets, automated billing through Openpay, and a pipeline auditing ~10,000 telemetry records per hour. Before that, fullstack at **Arrendamientos Nutibara**: microservices, Angular, Flutter and Airflow DAGs for the boring parts.
 
-Eighth semester of Computer Science at Universidad Nacional de Colombia (class of 2027). Outside the terminal: formal languages, topology, and anything that happens below the abstraction line.
+Eighth semester of Computer Science at Universidad Nacional de Colombia (class of 2027), with a solid base in operating systems and low-level programming.
 
 ## ▍PRODUCTION LOG
 
@@ -66,21 +66,10 @@ processing    Pandas · NumPy · Polars · Apache Airflow · Celery · RQ
 stores        PostgreSQL · SQL Server · MongoDB · Redis
 cloud         AWS Lambda · S3 · EC2 · ECS · ECR · Docker · Azure DevOps
 testing       xUnit · NUnit · Moq · JUnit 5 · Mockito · Pytest · Jest
-tooling       Git · Linux · Neovim + LSP · Maven · Gradle · Poetry · uv
-              Excel · Power BI
+tooling       Git · Linux · Maven · Gradle · Poetry · uv
 ```
 
 </details>
-
-## ▍SIGNAL
-
-```text
-reading     munkres — topology
-            hopcroft — automata & formal languages
-            lang / herstein — abstract algebra
-exploring   freebsd · c · systems programming · source over blog posts
-editor      neovim + lsp, because the mouse is a distraction
-```
 
 ## ▍OPERATING PRINCIPLES
 
@@ -90,13 +79,6 @@ editor      neovim + lsp, because the mouse is a distraction
 03  the best abstraction is the one you can delete
 04  optimize the query before you optimize the cluster
 ```
-
-## ▍TELEMETRY
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=juanRiveraAlvarez&show_icons=true&hide_border=true&bg_color=0A0A0F&title_color=00F0FF&text_color=C8C8D0&icon_color=FF2E88&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=juanRiveraAlvarez&layout=compact&hide_border=true&bg_color=0A0A0F&title_color=9DFF20&text_color=C8C8D0&langs_count=6" alt="Top languages" />
-</div>
 
 ## ▍CONTACT
 
