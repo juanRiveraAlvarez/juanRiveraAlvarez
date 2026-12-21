@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Juan Pablo Rivera Álvarez — Backend Engineer, Medellín">
+  <title>Juan Pablo Rivera Álvarez — Backend Engineer</title>
+  <defs>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00F0FF"/>
+      <stop offset="0.55" stop-color="#9DFF20"/>
+      <stop offset="1" stop-color="#FF2E88"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#16162A" stroke-width="1"/>
+    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#FFFFFF" opacity="0.03"/>
+    </pattern>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="1198" height="298" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="#07070B"/>
+    <rect width="1200" height="300" fill="url(#grid)" opacity="0.65"/>
+
+    <circle cx="150" cy="320" r="230" fill="#00F0FF" opacity="0.10"/>
+    <circle cx="1075" cy="30" r="210" fill="#FF2E88" opacity="0.10"/>
+    <circle cx="700" cy="330" r="170" fill="#9DFF20" opacity="0.05"/>
+
+    <g font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#565678" letter-spacing="2.4">
+      <text x="48" y="42">// ROOT@MEDELLIN :: PROFILE.SYS</text>
+      <text x="1152" y="42" text-anchor="end">LAT 6.2442 · LON -75.5812 · UTC-5</text>
+    </g>
+
+    <g font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="56" font-weight="700" letter-spacing="1">
+      <text x="51" y="135" fill="#FF2E88" opacity="0.40">JUAN PABLO RIVERA ÁLVAREZ</text>
+      <text x="45" y="129" fill="#00F0FF" opacity="0.35">JUAN PABLO RIVERA ÁLVAREZ</text>
+      <text x="48" y="132" fill="#EAF9FF">JUAN PABLO RIVERA ÁLVAREZ</text>
+    </g>
+
+    <rect x="48" y="150" width="290" height="3" fill="url(#neon)" filter="url(#glow)"/>
+    <rect x="48" y="150" width="1104" height="1" fill="#1C1C32"/>
+
+    <g font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" letter-spacing="3.2">
+      <text x="48" y="190">
+        <tspan fill="#9DFF20">BACKEND ENGINEER</tspan>
+        <tspan fill="#3E3E5C">  //  </tspan>
+        <tspan fill="#8A8AA8">APIS · DATA · CLOUD · LOW-LEVEL</tspan>
+      </text>
+    </g>
+
+    <g font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">
+      <text x="48" y="252" fill="#00F0FF">&gt;</text>
+      <text x="66" y="252" fill="#7A7A96" letter-spacing="0.6">building systems that survive production</text>
+    </g>
+
+    <g fill="#FF2E88" opacity="0.55">
+      <rect x="1004" y="66" width="3" height="34"/>
+      <rect x="1013" y="66" width="5" height="26"/>
+      <rect x="1024" y="66" width="2" height="34"/>
+      <rect x="1032" y="66" width="4" height="18"/>
+      <rect x="1042" y="66" width="2" height="34"/>
+      <rect x="1050" y="66" width="6" height="30"/>
+      <rect x="1062" y="66" width="3" height="22"/>
+      <rect x="1071" y="66" width="2" height="34"/>
+      <rect x="1079" y="66" width="5" height="14"/>
+      <rect x="1090" y="66" width="3" height="34"/>
+      <rect x="1099" y="66" width="4" height="28"/>
+      <rect x="1109" y="66" width="2" height="20"/>
+      <rect x="1117" y="66" width="6" height="34"/>
+      <rect x="1129" y="66" width="3" height="16"/>
+      <rect x="1138" y="66" width="4" height="30"/>
+      <rect x="1148" y="66" width="2" height="34"/>
+    </g>
+
+    <g fill="#9DFF20">
+      <circle cx="1122" cy="246" r="4"/>
+      <text x="1112" y="250" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="2.4">ONLINE</text>
+    </g>
+
+    <g fill="none" stroke="#00F0FF" stroke-opacity="0.30" stroke-width="1.5">
+      <path d="M10 36V10H36"/>
+      <path d="M1164 10H1190V36"/>
+      <path d="M10 264V290H36"/>
+      <path d="M1190 264V290H1164"/>
+    </g>
+
+    <g fill="#9DFF20" opacity="0.85">
+      <rect x="634" y="180" width="8" height="14"/>
+    </g>
+    <g fill="#00F0FF" opacity="0.55">
+      <rect x="852" y="150" width="54" height="2"/>
+    </g>
+
+    <rect width="1200" height="300" fill="url(#scan)"/>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="298" rx="16" fill="none" stroke="#24243C"/>
+  <rect x="1" y="1" width="1198" height="298" rx="16" fill="none" stroke="url(#neon)" stroke-opacity="0.5" stroke-dasharray="180 1600"/>
+</svg>
